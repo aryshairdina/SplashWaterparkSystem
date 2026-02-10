@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Splash Horizon Waterpark</title>
+    <!-- Importing Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        /* Header section */
+        header {
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header h1 {
+            font-family: 'Pacifico', cursive; /* Beautiful, serif font */
+            font-size: 2rem;
+            color: #333;
+            margin: 0;
+        }
+
+        header .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        header .buttons a {
+            text-decoration: none;
+            color: white;
+            background-color: #007BFF; /* Primary button color */
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: background 0.3s ease;
+        }
+
+        header .buttons a:hover {
+            background-color: #0056b3; /* Darker shade on hover */
+        }
+
+        /* Hero Section */
+        .hero {
+            background-image: url('images/waterpark-background.png'); /* Replace with the correct image path */
+            background-size: cover;
+            background-position: center;
+            height: calc(100vh - 80px); /* Full height minus header */
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-family: 'Georgia', serif; /* Beautiful, serif font */
+            margin: 0;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero p {
+            font-family: 'Pacifico', cursive; /* Interesting font */
+            font-size: 1.8rem;
+            margin: 10px 0 0;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Splash Horizon Waterpark</h1>
+        <div class="buttons">
+            <a href="staff-login.jsp">Staff Login</a>
+            <a href="login.jsp">Customer Login</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <h1>It Starts With a Splash</h1>
+        <p>Where Adventures Begin</p>
+    </div>
+</body>
+</html>
